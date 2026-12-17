@@ -44,7 +44,7 @@ in the dashboard.
 
 You need two things, and no coding experience:
 
-- [ ] **VS Code 1.139 or newer.** Free download from [code.visualstudio.com](https://code.visualstudio.com).
+- [ ] **VS Code 1.123 or newer.** Free download from [code.visualstudio.com](https://code.visualstudio.com).
       Check your version under **Help > About** (on a Mac: **Code > About Visual Studio Code**).
 - [ ] **A GitHub account with Copilot turned on.** Sign in with the **Accounts** icon at the bottom
       left of VS Code. If your company manages Copilot, ask your IT contact which account to use.

@@ -152,9 +152,9 @@ Check your next achievement:
 @copilot What achievements am I closest to unlocking?
 ```
 
-Use it as a micro-goal system. If you're close to **Flow State** (2+ hours of continuous coding), block your calendar. If you're close to **Decision Logger** (5 decisions logged in a week), write down the choices you've been making.
+Use it as a micro-goal system. If you're close to **Week Streak** (7 days in a row), keep the streak going. If you're close to **Decision Logger** (5 decisions logged in a week), write down the choices you've been making.
 
-All 12 badges are listed under **System > Badges** in the dashboard and in the [FAQ](faq.md#what-are-the-achievement-badges).
+All 10 badges are listed under **System > Badges** in the dashboard and in the [FAQ](faq.md#what-are-the-achievement-badges).
 
 ---
 

@@ -27,7 +27,7 @@
 
 - **Remembers.** The files you edited, the errors you hit, the terminal commands you ran, your commits, and your Copilot, Claude Code and Codex sessions. Ask about it in plain words, or replay any past coding day in Time Machine.
 - **Local.** Your activity is recorded and stored on your own machine. No third-party analytics. See [Privacy](#privacy).
-- **Works with Copilot and Claude Code.** Both can recall your history and tell you which assistant changed a file. In Copilot Chat, ask `@xm` or let Copilot use the memory tools. With your agreement on first run, Claude Code connects to the same memory and gets an agent and four memory skills. Codex sessions are recorded too and appear in the dashboard beside the other two.
+- **Works with Copilot and Claude Code.** Both can recall your history and tell you which assistant changed a file. In Copilot Chat, ask `@xm` or let Copilot use the memory tools. With your agreement on first run, Claude Code connects to the same memory and gets an agent and five memory skills. Codex sessions are recorded too and appear in the dashboard beside the other two.
 - **Not just notes.** An assistant's own memory keeps the notes it chooses to write down. Axyome XM records the work itself, so the answer comes from what you did.
 
 ---
@@ -52,10 +52,11 @@ Within seconds, your AI assistant retrieves the exact file, error message, and t
 | **Keyword Search** | FTS5 keyword search over activity, decisions and chat history, ranked by match and recency |
 | **XM Wiki** | Auto-generates a searchable knowledge base from your sessions |
 | **Session Analytics** | ATI score, productivity heatmap, tool usage breakdown |
-| **Achievement System** | 12 badges: Prompt Master, Flow State, Week Streak, and more |
+| **Achievement System** | 10 badges: Prompt Master, Week Streak, Memory Champion and more |
 | **54 MCP Tools** | Full `axm_*` tool suite - ask AI to search, recall, and log for you |
 | **Time Machine** | Replay any past coding day chapter by chapter |
 | **Copilot, Claude Code, Codex** | Dashboard compares the three assistants side by side |
+| **Token use** | Today's Claude Code and Codex output tokens in the status bar; one click opens the per-model view |
 | **Local-first** | Your data stays on your machine. Nothing is sent anywhere unless you sign in — see [Privacy](#privacy). |
 
 ---
@@ -74,7 +75,7 @@ In editors that install extensions from [Open VSX](https://open-vsx.org/extensio
 
 ### Claude Code plugin
 
-The extension installs the Axyome XM plugin for Claude Code for you: an agent and four memory skills. You can also add it from GitHub in Claude Code:
+The extension installs the Axyome XM plugin for Claude Code for you: an agent and five memory skills. You can also add it from GitHub in Claude Code:
 
 ```text
 /plugin marketplace add axyome-ai/axyome-xm
@@ -126,6 +127,8 @@ Step-by-step guides that end with something working.
 
 8 tabs: Home, Activity, AI, Quality, Intel, Wellness, Replay and System.
 
+**Token use.** The status bar shows the output tokens Claude Code and Codex produced today. Click it to open the AI tab, with tokens per model and the share that came from Claude Code subagents. Copilot gives no token data, so none is shown for it. Axyome XM does not track plan limits.
+
 -> [Dashboard tour with screenshots of every tab](docs/dashboard.md)
 
 ---
@@ -145,12 +148,12 @@ Step-by-step guides that end with something working.
 
 | Platform | VSIX Size |
 |----------|-----------|
-| Windows (win32-x64) | ~25 MB |
-| Linux (linux-x64) | ~30 MB |
-| macOS Intel (darwin-x64) | ~27 MB |
-| macOS Apple Silicon (darwin-arm64) | ~26 MB |
+| Windows (win32-x64) | ~27 MB |
+| Linux (linux-x64) | ~32 MB |
+| macOS Intel (darwin-x64) | ~30 MB |
+| macOS Apple Silicon (darwin-arm64) | ~28 MB |
 
-Sizes measured on the 1.0.23 build.
+Sizes measured on the 1.2.18 build.
 
 ---
 
@@ -196,6 +199,9 @@ axm_health                 - Check that your memory is working
 Every feature works on every plan, and a plan never deletes your data — it only changes how much
 history you can see. Axyome XM runs as a 30-day preview first; after that, a free account is
 needed to keep using it. Details: [app.axyome.ai/pricing](https://app.axyome.ai/pricing).
+
+Only need to find and export your chats? [Axyome Lite](https://marketplace.visualstudio.com/items?itemName=axyome-ai.axyome-lite)
+is free and open source, needs no account, and lists your Copilot, Claude Code and Codex chats and saves them as Markdown.
 
 ---
 
@@ -336,5 +342,6 @@ description, the steps to reproduce and the impact.
 ## License
 
 Proprietary (c) [Axyome](https://axyome.ai) - All rights reserved.  
+The Claude Code plugin in our GitHub repository (`plugins/axyome-xm`) is under the MIT licence.  
 See [LICENSE](LICENSE) for details. Third-party components and their licences are listed in
 `THIRD-PARTY-NOTICES.txt`, shipped with the extension.

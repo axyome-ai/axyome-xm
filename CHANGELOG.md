@@ -4,6 +4,45 @@ All notable changes to Axyome XM are listed here. Maintained by the Axyome.ai Te
 
 ---
 
+## [1.2.18] - 2026-12-15
+
+- **Copilot replies are saved in full**, even when VS Code restarts right after the reply.
+- **When Copilot cannot load the memory tools, the skills say so and point to `@xm`**, which answers from the same memory.
+- **The Marketplace listing shows the agent tools** Axyome XM gives Copilot.
+
+### Requirements
+
+VS Code 1.123 or later, on Windows, Linux or macOS.
+
+## [1.2.17] - 2026-12-14
+
+- **You stay signed in after a restart**, however long ago you signed in.
+
+## [1.2.16] - 2026-12-02
+
+- **Token use in the status bar.** Today's Claude Code and Codex output tokens. Hover for today and the last 7 days per model, and the share used by subagents; click to open the AI tab on Models.
+- **A fifth memory skill, `activity-recall`,** for Claude Code and Copilot: questions about what you or an assistant changed, ran or worked on go to the memory first.
+- **The Claude Code plugin follows every upgrade** of the extension.
+
+## [1.2.15] - 2026-11-29
+
+- **Time Machine's Day view shows the whole local day**, from 00:00 to 23:59, with up to 20,000 events.
+- **Time Machine counts real test runs and git operations only.**
+- **A decision's reason is kept** and found by decision search.
+- **System > Account opens faster.**
+- **Intel** shows your level and score, and "Great Work!" from a score of 80.
+- **Quality > Files** leaves out temporary scratchpads and test folders.
+
+## [1.2.13] to [1.2.14] - 2026-11-26
+
+- **The AI tab opens faster** on "All", "Month" and "Week", and says "Loading…" while its figures are built.
+
+## [1.2.10] to [1.2.12] - 2026-11-24 to 2026-11-25
+
+- **Files Codex writes from a shell or PowerShell command are recorded as Codex edits.**
+
+---
+
 ## [1.0.23] - Pre-release
 
 The first public version of Axyome XM.

@@ -58,6 +58,8 @@ output tokens per commit, prompt-to-commit time, agent tool failures, cache-hit
 ratio, active AI days, failed commands and tokens used, each with its trend.
 **Sessions** lists every Claude Code, Copilot and Codex session; **Models**
 shows tokens per model.
+The token count in the status bar opens **Models** directly: click it, or run
+**Axyome XM: Show Token Use** from the Command Palette.
 
 ![AI tab - Overview](images/dashboard-ai.png)
 

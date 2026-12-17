@@ -89,14 +89,14 @@ are not listed still run when called by name).
 ### Which AI assistants support `axm_*` tools?
 
 Any MCP-compatible assistant:
-- **GitHub Copilot** (VS Code 1.139+) - the extension registers the server with VS Code (see above)
-- **Claude Code** - when you agree on first run, Axyome XM connects it for you and adds an agent and three memory skills
+- **GitHub Copilot** (VS Code 1.123+) - the extension registers the server with VS Code (see above)
+- **Claude Code** - when you agree on first run, Axyome XM connects it for you and adds an agent and five memory skills
 
 ---
 
 ### Why does Copilot say it can't find the `axm_*` tools?
 
-1. Ensure VS Code is **1.139 or newer** (`Help - About`)
+1. Ensure VS Code is **1.123 or newer** (`Help - About`)
 2. Do a **full restart** of VS Code (close and reopen - not just `Reload Window`)
 3. Check the extension is enabled: Extensions panel - search "Axyome XM" - ensure it's not disabled
 4. Run `Ctrl+Shift+P` -> **Axyome XM: Show Statistics** to verify the server is running
@@ -164,18 +164,16 @@ dashboard.
 
 ### What are the Achievement Badges?
 
-12 badges you unlock by hitting milestones. See them under **System > Badges**
+10 badges you unlock by hitting milestones. See them under **System > Badges**
 in the dashboard ([screenshot](dashboard.md#badges)).
 
 | Badge | Unlock Condition |
 |-------|----------------|
 | Prompt Master | 12+ AI tool calls per prompt (weekly ratio) |
-| Flow State | 2+ hours of continuous coding without breaks |
 | First-Try | Commit without prior errors |
 | Speed Demon | 500+ events in a single hour |
 | Clean Coder | Commit with 0 TypeScript errors |
 | Early Bird | 10+ events before 8 AM |
-| Night Owl | 10+ events after 10 PM |
 | AI Whisperer | 100+ AI tool invocations in one day |
 | Pattern Finder | Use `axm_search_patterns` 10+ times |
 | Decision Logger | Log 5+ decisions in a week |
