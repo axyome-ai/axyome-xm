@@ -23,7 +23,7 @@ On a new install, Intel, Wellness and some sub-tabs (for example Heatmap,
 Patterns, Wiki and Badges) are hidden. Tick them in **System › Settings** to
 show them.
 
-Screenshots below were captured from Axyome XM 1.2.18 on 2026-12-17 with real
+Screenshots below were captured from Axyome XM 1.2.18 on 2026-12-18 with real
 activity data. The title bar shows the running version (VS Code capitalises
 view titles, so it reads "V1.2.18"). The account name and project names are
 blurred, and lists of file paths are left out.
