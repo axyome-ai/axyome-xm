@@ -207,7 +207,7 @@ is free and open source, needs no account, and lists your Copilot, Claude Code a
 
 ## Privacy
 
-- **100% local storage.** On Free and Pro, your activity is stored only on your computer.
+- **100% local storage.** On Free and Pro, your activity is stored only on your computer. One exception: if you join a team, the team receives daily totals (numbers only), never your prompts, code or commands.
 - **Nothing is recorded until you choose.** On first run a panel lists every capture source (Claude Code,
   Codex, Copilot chat and agent edits, files, git, terminal, editor, selections, problems, debug, tasks, coding
   time) with one line saying what it stores. **Recommended** turns them all on, every source has its own

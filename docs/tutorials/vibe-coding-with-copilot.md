@@ -225,7 +225,8 @@ requests.
 - **If you sign in,** Axyome XM contacts `api.axyome.ai` to confirm your plan when VS Code starts,
   when its window regains focus and about every 4 hours, and registers this device (a device ID,
   its name, platform and version numbers). There are no third-party
-  analytics. On Free and Pro, your activity is stored only on your computer.
+  analytics. On Free and Pro, your activity is stored only on your computer. One exception: if you join a team, the
+  team receives daily totals (numbers only), never your prompts, code or commands.
 - **Take it with you:** **Axyome XM: Export All My Data** writes everything to JSON and Markdown
   files in a folder you choose.
 - **Remove it:** **Axyome XM: Delete All My Data** (type `DELETE` to confirm) erases the recorded
