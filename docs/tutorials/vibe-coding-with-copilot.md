@@ -226,7 +226,8 @@ requests.
   when its window regains focus and about every 4 hours, and registers this device (a device ID,
   its name, platform and version numbers). There are no third-party
   analytics. On Free and Pro, your activity is stored only on your computer. One exception: if you join a team, the
-  team receives daily totals (numbers only), never your prompts, code or commands.
+  team receives daily totals (numbers only). A team on a paid plan can instead choose to receive its members' full
+  activity, with secrets removed; you are told before you join, and when a team switches to it.
 - **Take it with you:** **Axyome XM: Export All My Data** writes everything to JSON and Markdown
   files in a folder you choose.
 - **Remove it:** **Axyome XM: Delete All My Data** (type `DELETE` to confirm) erases the recorded

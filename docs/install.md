@@ -60,7 +60,7 @@ the dashboard.
 
 ## Data Location
 
-Your activity is stored only on your computer, unless you join a team: the team then receives daily totals (numbers only), never your prompts, code or commands. If you sign in, Axyome XM contacts `api.axyome.ai` for your account and plan; signed out, it makes no calls to Axyome servers.
+Your activity is stored only on your computer, unless you join a team: the team then receives daily totals (numbers only). A team on a paid plan can instead choose to receive its members' full activity, with secrets removed; you are told before you join, and when a team switches to it. If you sign in, Axyome XM contacts `api.axyome.ai` for your account and plan; signed out, it makes no calls to Axyome servers.
 
 | OS | Path |
 |----|------|
