@@ -4,6 +4,13 @@ All notable changes to Axyome XM are listed here. Maintained by the Axyome.ai Te
 
 ---
 
+## [1.2.21] to [1.2.23] - 2026-12-18 to 2026-12-20
+
+- **Copilot tokens are counted.** Where Copilot records them, they appear in the status bar and on the AI tab, beside Claude Code and Codex.
+- **More kinds of keys and passwords are recognised and hidden**, such as Google, Stripe, npm, GitLab and Hugging Face keys, and a password in a URL.
+- **The dashboard's repository filter is ready as soon as VS Code starts.**
+- **If you join a team,** the team receives your daily totals (numbers only). A team on a paid plan can choose to receive more; the [README](README.md#privacy) says what. **System > Account** shows what is shared.
+
 ## [1.2.18] - 2026-12-15
 
 - **Copilot replies are saved in full**, even when VS Code restarts right after the reply.

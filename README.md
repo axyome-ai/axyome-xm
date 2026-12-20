@@ -56,7 +56,7 @@ Within seconds, your AI assistant retrieves the exact file, error message, and t
 | **54 MCP Tools** | Full `axm_*` tool suite - ask AI to search, recall, and log for you |
 | **Time Machine** | Replay any past coding day chapter by chapter |
 | **Copilot, Claude Code, Codex** | Dashboard compares the three assistants side by side |
-| **Token use** | Today's Claude Code and Codex output tokens in the status bar; one click opens the per-model view |
+| **Token use** | Today's Claude Code, Codex and Copilot output tokens in the status bar; one click opens the per-model view |
 | **Local-first** | Your data stays on your machine. Nothing is sent anywhere unless you sign in — see [Privacy](#privacy). |
 
 ---
@@ -127,7 +127,7 @@ Step-by-step guides that end with something working.
 
 8 tabs: Home, Activity, AI, Quality, Intel, Wellness, Replay and System.
 
-**Token use.** The status bar shows the output tokens Claude Code and Codex produced today. Click it to open the AI tab, with tokens per model and the share that came from Claude Code subagents. Copilot gives no token data, so none is shown for it. Axyome XM does not track plan limits.
+**Token use.** The status bar shows the output tokens Claude Code, Codex and Copilot produced today. Click it to open the AI tab, with tokens per model and the share that came from Claude Code subagents. For Copilot, XM counts the requests for which Copilot recorded tokens. Axyome XM does not track plan limits.
 
 -> [Dashboard tour with screenshots of every tab](docs/dashboard.md)
 
