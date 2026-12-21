@@ -4,6 +4,11 @@ All notable changes to Axyome XM are listed here. Maintained by the Axyome.ai Te
 
 ---
 
+## [1.2.25] - 2026-12-21
+
+- **The Time Machine has past days from the first day.** Its date list also holds earlier days on which you made commits or used Copilot, Claude Code or Codex. A day from before you installed Axyome XM shows your commits and says that it was not recording yet.
+- **Text stored by older versions is checked too.** Once after the update, in the background, recognised keys and passwords are removed from the history already on your computer.
+
 ## [1.2.21] to [1.2.23] - 2026-12-18 to 2026-12-20
 
 - **Copilot tokens are counted.** Where Copilot records them, they appear in the status bar and on the AI tab, beside Claude Code and Codex.
