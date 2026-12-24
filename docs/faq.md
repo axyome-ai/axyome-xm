@@ -4,7 +4,7 @@
 
 ### Does Axyome XM send any data to the cloud?
 
-Only in specific cases. Axyome XM is local-first: captured activity is persisted locally on your machine. On Free and Pro, your activity is stored only on your computer. One exception: if you join a team, the team receives daily totals (numbers only). A team on a paid plan can instead choose to receive its members' full activity, with secrets removed; you are told before you join, and when a team switches to it. The extension contacts the network only to talk to `api.axyome.ai` while you are signed in (sign-in, plan check, device registration). The built-in MCP server makes no network calls, and there are no third-party analytics. See [Network](../README.md#network).
+Only in specific cases. Axyome XM is local-first: captured activity is persisted locally on your machine. On Free and Pro, your activity is stored only on your computer. One exception: if you join a team, the team receives daily totals (numbers only). A team on a paid plan can instead choose to receive its members' full activity, with secrets removed; you are told before you join, and when a team switches to it. The extension contacts the network only to talk to `api.axyome.ai` while you are signed in (sign-in, plan check, device registration), and to talk to `api.github.com` if you turn on a GitHub setting (off by default). The built-in MCP server makes no network calls, and there are no third-party analytics. See [Network](../README.md#network).
 
 ---
 

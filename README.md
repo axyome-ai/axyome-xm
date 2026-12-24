@@ -213,8 +213,9 @@ is free and open source, needs no account, and lists your Copilot, Claude Code a
   time) with one line saying what it stores. **Recommended** turns them all on, every source has its own
   switch, and nothing is recorded until you press **Start recording**. Change it any time with
   **Axyome XM: Review Capture Settings**.
-- **No account, no network.** Without an account, Axyome XM makes no calls to Axyome servers. There are
-  no third-party analytics, and the built-in MCP server makes no network calls at all.
+- **No account, no network by default.** Without an account, Axyome XM makes no calls to Axyome servers. It
+  contacts GitHub only if you turn on a GitHub setting (see [Network](#network)). There are no third-party
+  analytics, and the built-in MCP server makes no network calls at all.
 - **Secrets are redacted.** Terminal commands, their output and editor selections pass through automatic secret
   redaction before they are stored.
 
@@ -290,6 +291,7 @@ the extension never deletes them.
 | When | Destination | What |
 |------|-------------|------|
 | You are signed in | `api.axyome.ai` | Sign-in, plan check (when VS Code starts, when its window regains focus and about every 4 hours), device registration (a device ID, its name, platform and version numbers) |
+| You turn on **GitHub CI runs** (`axyomeXM.ci.githubPoller.enabled`, off by default) | `api.github.com`, through the GitHub CLI (`gh`) and its sign-in | The GitHub Actions runs of the repositories you work in, every 15 minutes; nothing from your memory is sent |
 | You click a link | `app.axyome.ai`, in your browser | Sign-in, pricing and billing pages |
 
 Signed out, Axyome XM makes no calls to Axyome servers. VS Code itself may check the Marketplace for
